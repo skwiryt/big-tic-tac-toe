@@ -15,6 +15,7 @@ const display = (function() {
         document.querySelector("#player2-weapon").addEventListener('change', (e) => { propagateWeponChange(e) });
         document.querySelector("#versus-options").addEventListener('click', togglePlayer);
     }
+    // comment for test
     function togglePlayer() {
         let form = document.querySelector("#player-form");
         let secondPlayer = form.querySelector("#second-player");
